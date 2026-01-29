@@ -2,6 +2,11 @@
 
 End-to-end ML pipeline for fraud detection (classification) on a financial transaction dataset. Built for the ML Engineer practical assessment: production-grade pipeline, debugging/stability, performance improvement, and system design.
 
+## Dataset Link
+```
+https://www.kaggle.com/datasets/aryan208/financial-transactions-dataset-for-fraud-detection
+```
+
 ## Folder Structure
 
 ```
