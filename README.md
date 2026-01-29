@@ -119,8 +119,4 @@ All population-based stats are fit on train only and stored in artifacts for inf
 
 - **Doc:** `docs/TASK4_ML_SYSTEM_DESIGN.md` with diagram (Mermaid) and markdown for fraud detection: data ingestion, training pipeline, inference flow, monitoring & drift, retraining strategy.
 
-## Constraints Respected
-
-- No AutoML.
-- No end-to-end black-box libraries (modular code: validation, cleaning, features, model, persistence in separate modules).
 
